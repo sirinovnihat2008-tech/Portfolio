@@ -14,21 +14,55 @@
         <li><a href="index.html">Home</a></li>
         <li><a class="active" href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main class="container">
-    <h1>About</h1>
-
-    <section class="content-section">
-      <h2>About Me</h2>
-      <p>I am Nihat Shirinov, a Bachelor of Science student in Computer Science at ADA University. I am passionate about learning programming, exploring new technologies, and developing projects related to my field of study.
-
-I am motivated to understand how technology can be used to solve real-world problems. My goal is to continuously improve my programming skills, strengthen my technical knowledge, and gain practical experience in software development throughout my studies.</p>
+  <main class="container about-page">
+    <section class="about-banner">
+      <div>
+        <p class="about-kicker">About</p>
+        <h1>Nihat Shirinov</h1>
+        <p class="about-subtitle">Bachelor of Science student in Computer Science at ADA University.</p>
+      </div>
+      <div class="about-banner-rule" aria-hidden="true"><span></span></div>
     </section>
 
-    <section class="content-section">
+    <section class="about-card">
+      <span class="about-number" aria-hidden="true">01</span>
+      <div class="about-card-content">
+        <h2>About Me</h2>
+        <p>I am Nihat Shirinov, a Bachelor of Science student in Computer Science at ADA University. I am passionate about learning programming, exploring new technologies, and developing projects related to my field of study.
+
+I am motivated to understand how technology can be used to solve real-world problems. My goal is to continuously improve my programming skills, strengthen my technical knowledge, and gain practical experience in software development throughout my studies.</p>
+      </div>
+      <span class="about-symbol" aria-hidden="true">✦</span>
+    </section>
+
+    <section class="about-card">
+      <span class="about-number" aria-hidden="true">02</span>
+      <div class="about-card-content">
+        <h2>Education</h2>
+        <p class="education-schools">Secondary School No. 1 in Khirdalan<br>
+        Technical Humanitarian Lyceum (THL)<br>
+        Physics-Mathematics Oriented Lyceum (FRİTL)</p>
+        <p>ADA University — B.Sc. in Computer Science<br>  
+ <a href="https://www.iktlab.az/" target="_blank" rel="noopener noreferrer">IKTLAB</a> — IT Technician</p>
+      </div>
+      <span class="about-symbol" aria-hidden="true">⌂</span>
+    </section>
+
+    <section class="about-card">
+      <span class="about-number" aria-hidden="true">03</span>
+      <div class="about-card-content">
+        <h2>My future plans</h2>
+        <p>My next goal is to become a stronger engineer by deepening my programming knowledge, building meaningful projects, and learning from new challenges. I want to combine technical skills with creativity, responsibility, and a willingness to keep improving.</p>
+      </div>
+      <span class="about-symbol" aria-hidden="true">🚀</span>
+    </section>
+
+    <section class="about-technical-skills">
       <h2>Skills</h2>
       <ul class="simple-list">
         <li>Python</li>
@@ -37,15 +71,53 @@ I am motivated to understand how technology can be used to solve real-world prob
       </ul>
     </section>
 
-    <section class="content-section">
-      <h2>Education</h2>
-      <p>ADA University — B.Sc. in Computer Science<br>  
- IKTLAB — IT Technician</p>
+    <section class="about-skills">
+      <h2>Skills I keep developing</h2>
+      <div class="about-skills-grid">
+        <div class="about-skill">
+          <div class="about-skill-heading"><span>Time Management</span><span>82%</span></div>
+          <span class="about-skill-bar" role="progressbar" aria-label="Time Management" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span style="width: 82%"></span></span>
+        </div>
+        <div class="about-skill">
+          <div class="about-skill-heading"><span>Leadership</span><span>78%</span></div>
+          <span class="about-skill-bar" role="progressbar" aria-label="Leadership" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78"><span style="width: 78%"></span></span>
+        </div>
+        <div class="about-skill">
+          <div class="about-skill-heading"><span>Teamwork</span><span>88%</span></div>
+          <span class="about-skill-bar" role="progressbar" aria-label="Teamwork" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span style="width: 88%"></span></span>
+        </div>
+        <div class="about-skill">
+          <div class="about-skill-heading"><span>Problem-Solving</span><span>84%</span></div>
+          <span class="about-skill-bar" role="progressbar" aria-label="Problem-Solving" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span style="width: 84%"></span></span>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p><a href="https://github.com/sirinovnihat2008-tech/Portfolio" target="_blank" rel="noopener noreferrer">GitHub Portfolio</a></p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>Nihat Shirinov.</h2>
+        <p>ADA University</p>
+      </div>
+      <nav class="footer-column" aria-label="Explore">
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-column">
+        <h3>Get in touch</h3>
+        <a href="mailto:sirinonvihat2008@gmail.com">sirinonvihat2008@gmail.com</a>
+        <a href="tel:+994553185324">+994 55 318 53 24</a>
+        <a href="https://www.instagram.com/sirinovnihat7?bqrl=eXZ4bDR3NWMyejFs" target="_blank" rel="noopener noreferrer">@sirinovnihat7</a>
+      </div>
+      <div class="footer-column">
+        <h3>Find me online</h3>
+        <a href="https://github.com/sirinovnihat2008-tech/Portfolio" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+    </div>
   </footer>
   <script src="js/main.js"></script>
 </body>
